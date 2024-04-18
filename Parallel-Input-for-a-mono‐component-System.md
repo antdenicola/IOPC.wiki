@@ -13,6 +13,7 @@ Create a new folder named **4cpu_input** using the command `mkdir 4cpu_input`, a
 
 Once you're in the directory, execute iopc program and follow the instructions that appear on the screen. To execute iopc, type the command: `./iopc`. The code will interactively prompt for the following information. Let's input the appropriate values based on the system we are analyzing.
 
+_The screen will display prompts in a format similar to the following:_
 ***
 `> insert [1] for input program`
 
@@ -65,6 +66,7 @@ Once you're in the directory, execute iopc program and follow the instructions t
 `> Velocity read [1] yes, [2] no:`
 
 **2** (in this example the initial velocities are not assigned. Choose 1 in case you are processing a restart file)
+
 `> Insert the number of CPU: `
 
 **4**
@@ -72,5 +74,9 @@ Once you're in the directory, execute iopc program and follow the instructions t
 `----------------------------------------`
 ***
 
-
+### Check generated input files
+If everything proceeds smoothly, you should find the following files in your directory:
+* `fort.15`: This file contains information regarding the number and type of molecules assigned to each CPU.
+* `fort.20`: This is a courtesy copy of the original input file.
+* `fort.20+1` to `fort.20+N`: For this example, these files would be named `fort.21`, `fort.22`, `fort.23`, and `fort.24`, respectively. They contain the coordinates of molecules split according to the chosen number of CPUs.
 
