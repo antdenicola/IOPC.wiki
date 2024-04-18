@@ -1,1 +1,1 @@
-### How to rebuild a single trajectory file from the parallel outputs
+### How to build a trajectory file from the parallel outputs
